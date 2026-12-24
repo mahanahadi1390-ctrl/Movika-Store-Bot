@@ -10,7 +10,11 @@ from dotenv import load_dotenv
 load_dotenv()
 
 TOKEN = os.getenv("BOT_TOKEN")
-ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
+ADMIN_ID = int(
+    os.getenv("ADMIN_ID")
+    or os.getenv("ADMIN_IDS")
+    or "9133240179"
+)
 
 STORE_NAME = "Movika.ai12"
 CARD_INFO = "6219861975303164"
